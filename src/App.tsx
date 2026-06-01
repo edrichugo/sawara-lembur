@@ -23,7 +23,7 @@ import img9 from './assets/galeri/9.jpg';
 import img10 from './assets/galeri/10.jpg';
 
 // --- IMPORT FOTO PEMBICARA ---
-import abah from './assets/pembicara/abah.png';
+import abah from './assets/pembicara/abah.jpeg';
 import sukanta from './assets/pembicara/sukanta.jpeg';
 
 const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdVC8c85AkOGqqfP2FJnlen1fjkDgBlFtMJrRW57jbh1Ez6BA/viewform";
