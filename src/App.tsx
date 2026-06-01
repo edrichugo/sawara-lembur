@@ -227,7 +227,7 @@ export default function App() {
         )}
       </nav>
 
-      {/* --- HERO SECTION (KONSISTEN 12 GRID DESKTOP & MOBILE - DESKRIPSI UTUH TANPA TERPOTONG) --- */}
+      {/* --- HERO SECTION --- */}
       <section id="hero" className="pt-28 pb-16 md:pt-40 md:pb-28 bg-gradient-to-b from-sawala-light/10 via-sawala-bg to-sawala-bg relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#1b4322 2px, transparent 2px)', backgroundSize: '20px 20px' }}></div>
         
@@ -240,14 +240,12 @@ export default function App() {
               Sawala <span className="text-sawala-primary underline decoration-sawala-light decoration-wavy decoration-2">Lembur</span>
             </h1>
             
-            {/* Diperbaiki: Box menampung teks dibuat loose dan line-clamp dihapus agar deskripsi terbaca utuh tanpa titik-titik */}
             <div className="pb-1 md:pb-2">
               <p className="text-[11px] sm:text-base md:text-lg text-sawala-muted max-w-xl font-normal leading-relaxed text-justify sm:text-left">
                 Membangun ruang kolaborasi inklusif untuk peningkatan literasi mitigasi kebencanaan melalui rajutan kearifan lokal demi keselamatan masa depan masyarakat pesisir.
               </p>
             </div>
 
-            {/* Diperbaiki: Tombol diatur responsif. Di desktop sejajar samping (row), di mobile bertumpuk vertikal ke bawah */}
             <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 w-full sm:w-auto">
               <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="bg-sawala-dark text-white px-4 py-2.5 md:px-8 md:py-4 rounded-lg md:rounded-xl font-bold shadow-md hover:bg-sawala-primary transition-all text-center flex items-center justify-center gap-1.5 text-xs md:text-base whitespace-nowrap w-full sm:w-auto">
                 Daftar Sekarang <ArrowUpRight className="w-3.5 h-3.5 md:w-5 md:h-5" />
@@ -331,62 +329,74 @@ export default function App() {
           <div className="text-center max-w-2xl mx-auto mb-12">
             <h2 className="text-2xl md:text-4xl font-bold text-sawala-dark tracking-tight">Open Booth Exhibition</h2>
           </div>
-          <div className="flex flex-wrap justify-center gap-4 max-w-6xl mx-auto">
-            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2 w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2">
               <BookOpen className="w-5 h-5 text-sawala-primary" />
               <h3 className="text-base md:text-lg font-bold text-sawala-dark">Katalog Rambu Evakuasi</h3>
               <p className="text-xs text-sawala-muted leading-relaxed">Pameran buku katalog rambu evakuasi berbasis kearifan lokal.</p>
             </div>
-            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2 w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)]">
+            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2">
               <FileText className="w-5 h-5 text-sawala-primary" />
               <h3 className="text-base md:text-lg font-bold text-sawala-dark">Papan Infografis Mitigasi</h3>
               <p className="text-xs text-sawala-muted leading-relaxed">Papan infografis kebencanaan berbasis kearifan lokal.</p>
             </div>
-            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2 w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)]">
+            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2">
               <Gamepad2 className="w-5 h-5 text-sawala-primary" />
               <h3 className="text-base md:text-lg font-bold text-sawala-dark">Boardgame Edukasi</h3>
               <p className="text-xs text-sawala-muted leading-relaxed">Simulasi kebencanaan interaktif lewat permainan papan mekanik.</p>
             </div>
-            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2 w-full sm:w-[calc(50%-8px)] lg:w-[calc(50%-8px)] xl:w-[calc(33.333%-11px)]">
+            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2">
               <Users className="w-5 h-5 text-sawala-primary" />
               <h3 className="text-base md:text-lg font-bold text-sawala-dark">Buku Saku Peer-to-Peer</h3>
               <p className="text-xs text-sawala-muted leading-relaxed">Panduan bagi OSIS menjadi agen komunikasi mitigasi bencana di sekolah.</p>
             </div>
-            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2 w-full sm:w-[calc(50%-8px)] lg:w-[calc(50%-8px)] xl:w-[calc(33.333%-11px)]">
+            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2">
               <Users className="w-5 h-5 text-sawala-primary" />
               <h3 className="text-base md:text-lg font-bold text-sawala-dark">Modul Wali Murid</h3>
               <p className="text-xs text-sawala-muted leading-relaxed">Panduan komunikasi krisis dan kesiapsiagaan bencana bagi orang tua.</p>
             </div>
+            <div className="bg-sawala-bg p-5 md:p-6 rounded-2xl border border-gray-100 space-y-2">
+              <Users className="w-5 h-5 text-sawala-primary" />
+              <h3 className="text-base md:text-lg font-bold text-sawala-dark">Modul Guru</h3>
+              <p className="text-xs text-sawala-muted leading-relaxed">Panduan kesiapsiagaan bencana bagi guru di lingkungan sekolah.</p>
+            </div>
           </div>
 
-          {/* --- TALKSHOW SECTION --- */}
+          {/* --- TALKSHOW SECTION (KEMBALI KE UKURAN ASLI YANG SAMA BESAR DAN SIMETRIS) --- */}
           <div className="mt-20 md:mt-24">
             <div className="text-center max-w-2xl mx-auto mb-10 space-y-1">
               <span className="text-[10px] font-bold text-sawala-light uppercase tracking-widest block">Main Event</span>
               <h3 className="text-2xl md:text-3xl font-bold text-sawala-dark tracking-tight">Sesi Pembicara Talkshow</h3>
             </div>
-            <div className="flex flex-wrap justify-center gap-4 md:gap-6 max-w-3xl mx-auto px-4">
-              <div className="relative w-[calc(50%-8px)] sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden shadow-md border border-gray-100 group bg-sawala-dark/5 flex flex-col justify-end">
-                <div className="absolute inset-0 select-none bg-gradient-to-tr from-sawala-dark to-sawala-primary">
-                  <img src={abah} alt="Anis Faisal Reza" className="w-full h-full object-cover" />
+            
+            {/* Dikembalikan menggunakan layout aslimu agar kedua kotak foto ukurannya kembar proporsional */}
+            <div className="flex flex-wrap justify-center gap-6 max-w-3xl mx-auto px-4">
+              
+              {/* Pembicara 1: Abah Lala */}
+              <div className="w-[calc(50%-12px)] sm:w-64 flex flex-col space-y-3">
+                <div className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-md border border-gray-100 bg-sawala-dark/5">
+                  <img src={abah} alt="Anis Faisal Reza" className="w-full h-full object-cover transition-transform duration-300 hover:scale-102" />
                 </div>
-                <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/45 to-transparent pointer-events-none z-10" />
-                <div className="relative z-20 p-3 sm:p-5 text-center text-white">
-                  <h4 className="font-bold text-xs sm:text-sm md:text-base tracking-wide text-white">Anis Faisal Reza</h4>
-                  <p className="text-[9px] sm:text-xs text-white/70 font-medium tracking-wide mt-0.5">Founder GMLS</p>
+                <div className="text-center">
+                  <h4 className="font-bold text-sm sm:text-base tracking-wide text-sawala-dark leading-snug">Anis Faisal Reza</h4>
+                  <p className="text-[11px] sm:text-xs text-sawala-muted font-medium tracking-wide mt-0.5">Founder GMLS</p>
                 </div>
               </div>
 
-              <div className="relative w-[calc(50%-8px)] sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden shadow-md border border-gray-100 group bg-sawala-dark/5 flex flex-col justify-end">
-                <div className="absolute inset-0 select-none bg-gradient-to-tr from-sawala-dark to-sawala-primary">
-                  <img src={sukanta} alt="Pak H. Sukanta, S.Pd., M.Pd" className="w-full h-full object-cover" />
+              {/* Pembicara 2: Pak H. Sukanta */}
+              <div className="w-[calc(50%-12px)] sm:w-64 flex flex-col space-y-3"> 
+                {/* Dikembalikan ke w-64 asli agar simetris, ukuran font dipulihkan besar besar, teks Lebak turun aman */}
+                <div className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-md border border-gray-100 bg-sawala-dark/5">
+                  <img src={sukanta} alt="Pak H. Sukanta, S.Pd., M.Pd" className="w-full h-full object-cover transition-transform duration-300 hover:scale-102" />
                 </div>
-                <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/45 to-transparent pointer-events-none z-10" />
-                <div className="relative z-20 p-3 sm:p-5 text-center text-white">
-                  <h4 className="font-bold text-xs sm:text-sm md:text-base tracking-wide text-white leading-snug">Pak H. Sukanta, S.Pd., M.Pd</h4>
-                  <p className="text-[9px] sm:text-xs text-white/70 font-medium tracking-wide mt-0.5">Kepala BPBD Kabupaten Lebak</p>
+                <div className="text-center">
+                  <h4 className="font-bold text-sm sm:text-base tracking-wide text-sawala-dark leading-snug">Pak H. Sukanta, S.Pd., M.Pd</h4>
+                  <p className="text-[11px] sm:text-xs text-sawala-muted font-medium tracking-wide mt-0.5">
+                    Kepala BPBD Kabupaten Lebak
+                  </p>
                 </div>
               </div>
+
             </div>
           </div>
         </div>
@@ -442,7 +452,9 @@ export default function App() {
                     <Search className="w-4 h-4 text-white" />
                   </div>
                 </div>
-                <p className="text-left text-sawala-text font-medium text-[11px] sm:text-sm leading-snug px-0.5 line-clamp-2">
+                <p className={`text-left text-sawala-text font-medium text-[11px] sm:text-sm leading-snug px-0.5 ${
+                  index === 0 ? 'line-clamp-none' : 'line-clamp-2'
+                }`}>
                   {image.title}
                 </p>
               </div>
@@ -466,48 +478,44 @@ export default function App() {
         </div>
       </section>
 
-{/* --- CONTACT --- */}
-<section id="contact" className="py-20 md:py-24 bg-white">
-  <div className="max-w-7xl mx-auto px-6">
-    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-      <div className="lg:col-span-5 space-y-3">
-        <h2 className="text-2xl font-bold text-sawala-dark tracking-tight">Kontak Resmi Event</h2>
-        <p className="text-sawala-muted text-xs md:text-sm">Hubungi saluran resmi kami untuk pertanyaan delegasi atau kolaborasi aksi kebencanaan di lapangan.</p>
-      </div>
-      
-      <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
-        
-        {/* Instagram Card */}
-        <a href="https://instagram.com/sawala.lembur" target="_blank" rel="noopener noreferrer" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
-          <div className="flex justify-between items-start w-full">
-            <svg className="w-6 h-6 text-sawala-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-            <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-          </div>
-          <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Instagram</h4><p className="text-[11px] text-sawala-muted">@sawala.lembur</p></div>
-        </a>
+      {/* --- CONTACT --- */}
+      <section id="contact" className="py-20 md:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div className="lg:col-span-5 space-y-3">
+              <h2 className="text-2xl font-bold text-sawala-dark tracking-tight">Kontak Resmi Event</h2>
+              <p className="text-sawala-muted text-xs md:text-sm">Hubungi saluran resmi kami untuk pertanyaan delegasi atau kolaborasi aksi kebencanaan di lapangan.</p>
+            </div>
+            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              
+              <a href="https://instagram.com/sawala.lembur" target="_blank" rel="noopener noreferrer" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
+                <div className="flex justify-between items-start w-full">
+                  <svg className="w-6 h-6 text-sawala-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                  <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+                </div>
+                <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Instagram</h4><p className="text-[11px] text-sawala-muted">@sawala.lembur</p></div>
+              </a>
 
-        {/* WhatsApp Card (Sudah ditambahkan Arrow) */}
-        <a href="https://wa.me/6282310726660" target="_blank" rel="noopener noreferrer" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
-          <div className="flex justify-between items-start w-full">
-            <Phone className="w-5 h-5 text-sawala-primary" />
-            <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-          </div>
-          <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">WhatsApp</h4><p className="text-[11px] text-sawala-muted">082310726660</p></div>
-        </a>
+              <a href="https://wa.me/6282310726660" target="_blank" rel="noopener noreferrer" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
+                <div className="flex justify-between items-start w-full">
+                  <Phone className="w-5 h-5 text-sawala-primary" />
+                  <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+                </div>
+                <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">WhatsApp</h4><p className="text-[11px] text-sawala-muted">082310726660</p></div>
+              </a>
 
-        {/* Email Card (Sudah ditambahkan Arrow) */}
-        <a href="mailto:sawalalembur@gmail.com" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
-          <div className="flex justify-between items-start w-full">
-            <Mail className="w-5 h-5 text-sawala-primary" />
-            <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-          </div>
-          <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Email</h4><p className="text-[11px] text-sawala-muted break-all">sawalalembur@gmail.com</p></div>
-        </a>
+              <a href="mailto:sawalalembur@gmail.com" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
+                <div className="flex justify-between items-start w-full">
+                  <Mail className="w-5 h-5 text-sawala-primary" />
+                  <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+                </div>
+                <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Email</h4><p className="text-[11px] text-sawala-muted break-all">sawalalembur@gmail.com</p></div>
+              </a>
 
-      </div>
-    </div>
-  </div>
-</section>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* --- FOOTER --- */}
       <footer className="bg-sawala-dark text-white/90 pt-12 pb-6 border-t border-white/5">
