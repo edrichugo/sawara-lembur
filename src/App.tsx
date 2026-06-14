@@ -184,7 +184,7 @@ export default function App() {
                   Kepala SMAN 1 Bayah, Asep Darmamulya, mengapresiasi penyelenggaraan kegiatan tersebut karena memberikan pengalaman belajar yang relevan bagi para pelajar di wilayah yang memiliki potensi ancaman bencana.
                 </p>
                 <p>
-                  «“Pengetahuan mitigasi bencana merupakan kebutuhan penting bagi masyarakat yang tinggal di wilayah dengan potensi ancaman bencana. Kami berharap kegiatan seperti ini dapat terus berkembang dan menjangkau lebih banyak pelajar,” katanya.»
+                  “Pengetahuan mitigasi bencana merupakan kebutuhan penting bagi masyarakat yang tinggal di wilayah dengan potensi ancaman bencana. Kami berharap kegiatan seperti ini dapat terus berkembang dan menjangkau lebih banyak pelajar,” katanya.
                 </p>
                 <p>
                   Melalui Sawala Lembur, GMLS dan UMN berharap sinergi antara komunitas, institusi pendidikan, dan pemerintah semakin kuat dalam membangun masyarakat yang tangguh terhadap bencana. Program ini diharapkan menjadi langkah berkelanjutan dalam menumbuhkan budaya kesiapsiagaan di kalangan generasi muda dan masyarakat Lebak Selatan.
