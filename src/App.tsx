@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { 
   Menu, X, Calendar, MapPin, Clock, BookOpen, 
   Gamepad2, Users, FileText, Mail, 
-  Phone, ArrowUpRight, ChevronRight, Search, ArrowLeft, ChevronDown 
+  Phone, ArrowUpRight, ChevronRight, Search, ArrowLeft, ChevronDown, CheckCircle2
 } from 'lucide-react';
 
 // --- IMPORT LOGO ---
@@ -184,7 +184,7 @@ export default function App() {
                   Kepala SMAN 1 Bayah, Asep Darmamulya, mengapresiasi penyelenggaraan kegiatan tersebut karena memberikan pengalaman belajar yang relevan bagi para pelajar di wilayah yang memiliki potensi ancaman bencana.
                 </p>
                 <p>
-                  “Pengetahuan mitigasi bencana merupakan kebutuhan penting bagi masyarakat yang tinggal di wilayah dengan potensi ancaman bencana. Kami berharap kegiatan seperti ini dapat terus berkembang dan menjangkau lebih banyak pelajar,” katanya.
+                  «“Pengetahuan mitigasi bencana merupakan kebutuhan penting bagi masyarakat yang tinggal di wilayah dengan potensi ancaman bencana. Kami berharap kegiatan seperti ini dapat terus berkembang dan menjangkau lebih banyak pelajar,” katanya.»
                 </p>
                 <p>
                   Melalui Sawala Lembur, GMLS dan UMN berharap sinergi antara komunitas, institusi pendidikan, dan pemerintah semakin kuat dalam membangun masyarakat yang tangguh terhadap bencana. Program ini diharapkan menjadi langkah berkelanjutan dalam menumbuhkan budaya kesiapsiagaan di kalangan generasi muda dan masyarakat Lebak Selatan.
@@ -244,7 +244,7 @@ export default function App() {
                   Melalui media edukasi yang interaktif, para peserta nantinya diajak mengenali risiko di lingkungan sekitar serta langkah-langkah pengurangan risiko bencana yang dapat diterapkan sehari-hari.
                 </p>
                 <p>
-                  Untuk memperluas jangkauan informasi, kegiatan Sawala Lembur ini juga didukung oleh Dewan Pimpinan Daerah Komite Wartawan Reformasi Indonesia (DPD KWRI) Provinsi Banten dan radio Panorama FM. Melalui kolaborasi ini, diharapkan pameran "Sawala Lembur" mampu melahirkan generasi muda yang lebih mawas diri, tanggap darurat, and aktif membangun budaya siaga bencana di lingkungan keluarga maupun masyarakat luas.
+                  Untuk memperluas jangkauan informasi, kegiatan Sawala Lembur ini juga didukung oleh Dewan Pimpinan Daerah Komite Wartawan Reformasi Indonesia (DPD KWRI) Provinsi Banten dan radio Panorama FM. Melalui kolaborasi ini, diharapkan pameran "Sawala Lembur" mampu melahirkan generasi muda yang lebih mawas diri, tanggap darurat, dan aktif membangun budaya siaga bencana di lingkungan keluarga maupun masyarakat luas.
                 </p>
               </div>
             </div>
@@ -295,9 +295,6 @@ export default function App() {
             <button onClick={() => scrollToSection('press')} className="text-sawala-dark/80 hover:text-sawala-primary transition-colors text-sm cursor-pointer">Rilis Pers</button>
             <button onClick={() => scrollToSection('gallery')} className="text-sawala-dark/80 hover:text-sawala-primary transition-colors text-sm cursor-pointer">Galeri</button>
             <button onClick={() => scrollToSection('contact')} className="text-sawala-dark/80 hover:text-sawala-primary transition-colors text-sm cursor-pointer">Kontak</button>
-            <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="bg-sawala-dark text-white px-5 py-2.5 rounded-full text-xs font-bold hover:bg-sawala-primary hover:shadow-lg transition-all flex items-center gap-1 group">
-              Daftar Sekarang <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-            </a>
           </div>
 
           <button className="md:hidden text-sawala-dark p-1.5 z-50 hover:bg-gray-100 rounded-lg transition-colors" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -313,14 +310,11 @@ export default function App() {
             <button onClick={() => scrollToSection('press')} className="text-left py-2 text-sawala-dark/90 border-b border-gray-50 text-sm cursor-pointer">Rilis Pers</button>
             <button onClick={() => scrollToSection('gallery')} className="text-left py-2 text-sawala-dark/90 border-b border-gray-50 text-sm cursor-pointer">Galeri</button>
             <button onClick={() => scrollToSection('contact')} className="text-left py-2 text-sawala-dark/90 border-b border-gray-50 text-sm cursor-pointer">Kontak</button>
-            <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="bg-sawala-dark text-white py-3 rounded-xl text-center text-sm font-bold flex items-center justify-center gap-1">
-              Daftar Sekarang <ArrowUpRight className="w-4 h-4" />
-            </a>
           </div>
         )}
       </nav>
 
-      {/* --- HERO SECTION --- */}
+      {/* --- HERO SECTION (STATUS EVENT REVISI) --- */}
       <section id="hero" className="pt-28 pb-16 md:pt-40 md:pb-28 bg-gradient-to-b from-sawala-light/10 via-sawala-bg to-sawala-bg relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#1b4322 2px, transparent 2px)', backgroundSize: '20px 20px' }}></div>
         
@@ -339,16 +333,13 @@ export default function App() {
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 w-full sm:w-auto">
-              <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="bg-sawala-dark text-white px-4 py-2.5 md:px-8 md:py-4 rounded-lg md:rounded-xl font-bold shadow-md hover:bg-sawala-primary transition-all text-center flex items-center justify-center gap-1.5 text-xs md:text-base whitespace-nowrap w-full sm:w-auto">
-                Daftar Sekarang <ArrowUpRight className="w-3.5 h-3.5 md:w-5 md:h-5" />
-              </a>
-              <button 
-                onClick={() => scrollToSection('about')} 
-                className="bg-white text-sawala-dark border border-gray-200 px-4 py-2.5 md:px-8 md:py-4 rounded-lg md:rounded-xl font-bold hover:bg-gray-50 hover:border-sawala-primary/30 transition-all text-center text-xs md:text-base w-full sm:w-auto cursor-pointer"
-              >
-                Pelajari Kegiatan
-              </button>
+            {/* Komponen Banner Status Pengganti Tombol Agar Tidak Terlihat Kosong */}
+            <div className="inline-flex items-center gap-2.5 bg-white border border-gray-200 rounded-xl px-4 py-3 shadow-sm max-w-sm">
+              <CheckCircle2 className="w-5 h-5 text-sawala-light shrink-0" />
+              <div className="text-left">
+                <p className="text-xs font-bold text-sawala-dark">Rangkaian Kegiatan Selesai</p>
+                <p className="text-[11px] text-sawala-muted mt-0.5">Terima kasih atas partisipasi seluruh pihak.</p>
+              </div>
             </div>
           </div>
           
@@ -576,7 +567,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* --- REGISTRATION CTA --- */}
+      {/* --- TERIMA KASIH) --- */}
       <section className="py-16 md:py-20 bg-gradient-to-br from-sawala-dark to-sawala-primary text-white relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-6 text-center space-y-5 relative z-10">
           <h2 className="text-2xl md:text-5xl font-extrabold tracking-tight">Kenali Alam & Siagakan Diri</h2>
@@ -589,35 +580,72 @@ export default function App() {
       {/* --- CONTACT --- */}
       <section id="contact" className="py-20 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-            <div className="lg:col-span-5 space-y-3">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      
+            {/* Kolom Kiri: Judul Deskripsi */}
+            <div className="lg:col-span-4 space-y-3">
               <h2 className="text-2xl font-bold text-sawala-dark tracking-tight">Kontak Resmi Event</h2>
-              <p className="text-sawala-muted text-xs md:text-sm">Hubungi saluran resmi kami untuk pertanyaan delegasi atau kolaborasi aksi kebencanaan di lapangan.</p>
+              <p className="text-sawala-muted text-xs md:text-sm leading-relaxed">
+                Hubungi saluran resmi kami untuk pertanyaan delegasi atau kolaborasi aksi kebencanaan di lapangan.
+              </p>
             </div>
-            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
-              
-              <a href="https://instagram.com/sawala.lembur" target="_blank" rel="noopener noreferrer" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
-                <div className="flex justify-between items-start w-full">
-                  <svg className="w-6 h-6 text-sawala-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+      
+            {/* Kolom Kanan: Flex Box Cards Responsif */}
+            <div className="lg:col-span-8 flex flex-col sm:flex-row gap-4 w-full">
+        
+              {/* Card Instagram */}
+              <a 
+                href="https://instagram.com/sawala.lembur" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300 flex-1 min-w-0"
+              >
+                <div className="flex justify-between items-start w-full mb-6">
+                  <svg className="w-5 h-5 text-sawala-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                  </svg>
                   <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
                 </div>
-                <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Instagram</h4><p className="text-[11px] text-sawala-muted">@sawala.lembur</p></div>
+                <div>
+                  <h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Instagram</h4>
+                  <p className="text-[11px] text-sawala-muted mt-0.5 truncate">@sawala.lembur</p>
+                </div>
               </a>
 
-              <a href="https://wa.me/6282310726660" target="_blank" rel="noopener noreferrer" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
-                <div className="flex justify-between items-start w-full">
+              {/* Card WhatsApp */}
+              <a 
+                href="https://wa.me/6282310726660" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300 flex-1 min-w-0"
+              >
+                <div className="flex justify-between items-start w-full mb-6">
                   <Phone className="w-5 h-5 text-sawala-primary" />
                   <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
                 </div>
-                <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">WhatsApp</h4><p className="text-[11px] text-sawala-muted">082310726660</p></div>
+                <div>
+                  <h4 className="font-bold text-sawala-dark text-xs sm:text-sm">WhatsApp</h4>
+                  <p className="text-[11px] text-sawala-muted mt-0.5 truncate">082310726660</p>
+                </div>
               </a>
 
-              <a href="mailto:sawalalembur@gmail.com" className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300">
-                <div className="flex justify-between items-start w-full">
+              {/* Card Email (Fix: Alokasi ruang min-w lebih besar & layout teks aman sebaris) */}
+              <a 
+                href="mailto:sawalalembur@gmail.com" 
+                className="p-5 bg-sawala-bg rounded-xl border border-gray-100 flex flex-col justify-between group hover:border-sawala-primary transition-all duration-300 flex-[1.3] min-w-0"
+              >
+                <div className="flex justify-between items-start w-full mb-6">
                   <Mail className="w-5 h-5 text-sawala-primary" />
                   <ArrowUpRight className="w-4 h-4 text-sawala-muted/60 group-hover:text-sawala-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
                 </div>
-                <div className="mt-6"><h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Email</h4><p className="text-[11px] text-sawala-muted break-all">sawalalembur@gmail.com</p></div>
+                <div className="min-w-0">
+                  <h4 className="font-bold text-sawala-dark text-xs sm:text-sm">Email</h4>
+                  <p className="text-[11px] text-sawala-muted mt-0.5 block truncate w-full tracking-wide" title="sawalalembur@gmail.com">
+                    sawalalembur@gmail.com
+                  </p>
+                </div>
               </a>
 
             </div>
